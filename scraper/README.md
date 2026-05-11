@@ -37,3 +37,4 @@ Or `npm run all` to chain.
 - `scrape.mjs` — robots.txt + PDP analysis (Playwright) + schema QA pass
 - `refine.mjs` — re-extract word counts from `body_html` and normalize canonical comparison
 - `analyze.mjs` — produce `analysis.csv` + `methodology-log.md`
+- `wayback-archive.mjs` — submit each PDP to the Wayback Machine for point-in-time verification (`npm run wayback`). Resumable; failed submissions can be retried by re-running.

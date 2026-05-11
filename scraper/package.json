@@ -8,6 +8,7 @@
     "scrape": "node scrape.mjs",
     "refine": "node refine.mjs",
     "analyze": "node analyze.mjs",
+    "wayback": "node wayback-archive.mjs",
     "all": "npm run build-list && npm run scrape && npm run refine && npm run analyze"
   },
   "dependencies": {
