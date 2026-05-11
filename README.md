@@ -2,7 +2,7 @@
 
 Public dataset and source code for the research study **"Why ChatGPT Doesn't Recommend Your Products: An Analysis of 283 Shopify Stores"** published by [SkuRank](https://sku-rank.com).
 
-The pillar article and live data appendix live at [sku-rank.com](https://sku-rank.com).
+📄 **Read the full article:** https://sku-rank.com/guide/283-shopify-stores-ai-shopping
 
 ## What's in this repo
 
