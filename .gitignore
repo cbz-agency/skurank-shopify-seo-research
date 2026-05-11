@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+.env.*
+.DS_Store
+data/tranco-top1m.csv
+data/tranco-top1m.csv.zip
+data/progress.log
+data/run.log
+scraper/playwright-report/
+scraper/test-results/

@@ -1,0 +1,16 @@
+stat_name,numerator,denominator,percentage,sample_size,methodology
+AI bot blocking — GPTBot blocked in robots.txt,6,278,2.2%,278,Strict per-UA group parse of robots.txt; counts only sites where Disallow: / appears under a User-agent: GPTBot group without Allow: / override.
+AI bot blocking — ClaudeBot blocked,2,278,0.7%,278,Same as GPTBot.
+AI bot blocking — PerplexityBot blocked,0,278,0%,278,Same as GPTBot.
+AI bot blocking — Google-Extended blocked,4,278,1.4%,278,Same as GPTBot.
+AI bot blocking — at least one major AI bot blocked,6,283,2.1%,283,Sites where any of GPTBot/ClaudeBot/PerplexityBot/Google-Extended is blocked.
+PDPs missing Product schema (post-QA),102,283,36%,283,After schema QA second pass with extended wait + consent dismissal. Counts PDPs without Product or SoftwareApplication JSON-LD.
+PDPs missing AggregateRating despite displaying review widget,97,120,80.8%,120,"Among sites with detectable review widget vendor or visible review text, share missing AggregateRating in JSON-LD."
+PDPs missing Offer.availability flag,118,283,41.7%,283,Counts PDPs without an availability value in any Offer object inside Product JSON-LD.
+PDPs missing breadcrumb schema,222,283,78.4%,283,Counts PDPs without BreadcrumbList JSON-LD.
+PDPs with FAQ schema (rare/underused),3,283,1.1%,283,Counts PDPs with FAQPage JSON-LD. Likely near zero — used as underused-tactic angle.
+Median product description word count,28,283,9.9%,283,"p25=0, median=28, p75=87. Extracted from common Shopify description selectors."
+PDPs with under-50-word description,79,283,27.9%,283,Thin content threshold 50 words.
+PDPs flagged using default-template copy,87,283,30.7%,283,"Description text matched known default-template phrases (e.g. ""Pair text with an image"", ""Use this text to share information about your..."")."
+Primary product images with non-meaningful alt text,189,283,66.8%,283,"Alt classified non-meaningful if empty, generic (""image"", ""img"", ""photo"", etc.), or filename-as-alt."
+PDPs with broken or invalid canonical tag,174,283,61.5%,283,Counts canonical missing OR pointing to a different host/path than the PDP being analyzed.
